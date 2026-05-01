@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch App",
+            "request": "launch",
+            "mainClass": "App",
+            "vmArgs": "--module-path \"D:\\softwares\\javafx-sdk-26\\lib\" --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
